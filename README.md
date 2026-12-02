@@ -9,11 +9,11 @@ without losing its history when a session or computer changes.
 
 <a href="https://apps.apple.com/app/id6809739366"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download GrantTap on the App Store" height="40"></a>
 
-**GrantTap 1.0.2 for iPhone and iPad is a free download on the
-[App Store](https://apps.apple.com/app/id6809739366).** Plans are bought in the
-app through Apple. Apple Watch is a companion to the iPhone app. GrantTap 1.0.1
-for Mac is in App Review: it is available in TestFlight now and comes to the Mac
-App Store after Apple approves it.
+**GrantTap 1.0.10 for iPhone and iPad is a free download on the
+[App Store](https://apps.apple.com/app/id6809739366)** (since 1 December 2026;
+1.0.11 is in App Review). Plans are bought in the app through Apple. Apple Watch
+is a companion to the iPhone app. GrantTap 1.0.10 for Mac is a free download on
+the Mac App Store (since 2 December 2026).
 
 ## How the pieces fit
 
@@ -34,29 +34,35 @@ App Store after Apple approves it.
 
 ## What's new
 
-In GrantTap 1.0.2 for iPhone and iPad:
+In GrantTap 1.0.10 for iPhone, iPad and Mac:
 
-- rename, star and flag chats; starred chats get their own section in Now and Tasks;
-- edit a Mesh's repositories from the phone and rename a Mesh from its screen;
-- choose a New Task's Mesh from a searchable list, and search Repositories by
-  name, remote, Mesh or branch;
-- the model button shows the reasoning effort a chat runs with.
+- send a video to your agent: choose Photos or Videos in the composer, or record
+  up to 60 seconds; the phone shrinks it and attaches up to six frames with their
+  times, so Claude, Codex or Grok can see what is in it;
+- **Devices** always offers the chat key for browsers: scan the QR at
+  granttap.com/account and granttap.com/control can read and answer your
+  end-to-end encrypted chats (read the warning first);
+- a message the chat's history shows arrived counts as delivered, with no second
+  bubble;
+- the lock-screen Live Activity names chats as the chat list does.
 
-With GrantTap MCP 0.8.195 on the computer, the connection card in Claude
+Since 1.0.8 and 1.0.9: sign in with a passkey, a login or a computer's pairing QR;
+a chat's live map shows tool calls, skills and MCP servers as they run; Usage
+shows tokens by the hour; runs a chat started sit beneath it; approval modes stay
+as you set them.
+
+With GrantTap MCP 0.8.230 on the computer, the connection card in Claude
 (including the Claude desktop app), Codex, Cursor and Grok Build lists the phones
-paired with that computer and removes unused ones after a yes on a phone; the
-computer can be linked to your account with a passkey; runtime updates install
-automatically, with an Off switch on the card; and everything that passes the
-relay stays end-to-end encrypted.
+paired with that computer; the pairing QR signs the computer in to your account;
+runtime updates install automatically, with an Off switch on the card; and
+everything that passes the relay stays end-to-end encrypted.
 
-Coming in the next iPhone and iPad update (1.0.3), after Apple approves it:
+Next, in GrantTap 1.0.11 for iPhone and iPad (in App Review, not released yet):
 
-- runs a chat started hang beneath it in Now, Tasks and History, with how each ended;
-- review a chat's uncommitted changes and commit them from the phone;
-- **Devices** lists every phone a computer accepts and everything signed in to
-  your account, with Remove and Sign out;
-- passkey sign-in on the first screen, and sign-in on granttap.com by scanning
-  the QR on its account page.
+- Usage counts the tokens each MCP server, skill and command used;
+- Mesh → Skills shows the Skills a computer gives every project and lets you
+  write your own;
+- reorder and edit queued messages even after they reached the computer.
 
 ## Agents and Tasks
 
@@ -92,7 +98,15 @@ an authenticated loopback connection compatible with the App Sandbox.
 
 ## Connect devices
 
-Scan the Mac's QR code to pair an iPhone or iPad directly. A GrantTap account
+Scan the Mac's QR code to pair an iPhone or iPad directly. Account sign-in also
+supports private tokens and links in **Devices → Sign in with token**. From a
+passkey session, **Devices → Sign-in tokens** creates a named token for 15 minutes
+to 30 days and 1–100 sign-ins, shares its link, or revokes it. The secret is shown
+once. Revocation ends its account sessions; existing QR pairings are independent.
+Temporary token sessions cannot create further credentials or enroll a new
+computer. This signs in to GrantTap; provider sign-in stays separate.
+
+A GrantTap account
 offers a passkey alternative: link the Mac or its MCP service to the account,
 then sign in with the same passkey on the phone to find that Mac. The Mac
 encrypts a fresh pairing offer for the phone; the account service relays it
@@ -100,9 +114,8 @@ without receiving the pairing secret. The account shows linked computers and
 lets you revoke their access. Passkeys need a network connection; QR pairing
 remains available without an account.
 
-GrantTap 1.0.1 for Mac is in App Review and available in TestFlight until Apple
-approves it; the Mac License cannot be bought before then. It is **USD 39.99
-once**, sold in the Mac app: the universal configuration is a free download with
+GrantTap for Mac is on the Mac App Store (version 1.0.10). The Mac License is
+**USD 39.99 once**, sold in the Mac app: the universal configuration is a free download with
 a non-consumable Mac unlock. Final storefront prices and availability are
 determined by Apple's purchase sheet. The iPhone and iPad download is free.
 
